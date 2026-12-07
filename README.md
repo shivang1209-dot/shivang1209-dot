@@ -6,14 +6,14 @@
 
 ```console
 root@sh1v4ng:~$ whoami
-Shivang Tiwari — Application Security Engineer
+Shivang Tiwari - Application Security Engineer
 
 root@sh1v4ng:~$ cat /etc/motd
 [+] Role      : AppSec Engineer @ Sun King            (Jun 2026 → present)
 [+] Focus     : Red team research · VAPT · web / API / cloud attack paths
-[+] Building  : Autonomous Bug Bounty Hunter — AI agents × offensive security
+[+] Building  : Autonomous Bug Bounty Hunter - AI agents × offensive security
 [+] Bounties  : YesWeHack · HackerOne · Bugcrowd · Intigriti
-[+] TryHackMe : Top 1% · Rank #5,955 · 318 rooms · 32 badges
+[+] TryHackMe : Top 1% · Rank #2,104 · 581 rooms · 47 badges
 [+] Location  : India
 [+] Status    : hack the planet ██████████ 100%
 ```
@@ -30,9 +30,9 @@ root@sh1v4ng:~$ cat /etc/motd
 
 ```console
 root@sh1v4ng:~$ systemctl status autonomous-bug-bounty-hunter
-● autonomous-bug-bounty-hunter.service — active (running)
+● autonomous-bug-bounty-hunter.service - active (running)
    ├─ AI-powered autonomous pentesting platform
-   ├─ Stack : Mastra · TypeScript · Claude Agent SDK · RAG
+   ├─ Stack :  Python · Ollama · Claude Agent SDK · RAG
    └─ Scope : end-to-end web & API recon → detect → validate → report
 ```
 
@@ -58,10 +58,10 @@ root@sh1v4ng:~$ systemctl status autonomous-bug-bounty-hunter
 
 ```console
 root@sh1v4ng:~$ tail -n 4 ~/career.log
-[Jun 2026 → now]       Sun King                            — Application Security Engineer
-[Jun 2025 → Jun 2026]  Astra Security                      — Software Security Engineer I
-[Feb 2025 → Jun 2025]  Astra Security                      — SDE Security Intern (DAST · OWASP ZAP)
-[Dec 2022 → May 2025]  Association of Computer Enthusiasts — President (500+ members)
+[Jun 2026 → now]       Sun King                            - Application Security Engineer
+[Jun 2025 → Jun 2026]  Astra Security                      - Software Security Engineer I
+[Feb 2025 → Jun 2025]  Astra Security                      - SDE Security Intern
+[Dec 2022 → May 2025]  Association of Computer Enthusiasts - President (500+ members)
 ```
 
 <hr/>
@@ -70,14 +70,14 @@ root@sh1v4ng:~$ tail -n 4 ~/career.log
 
 | When | What |
 | :--- | :--- |
-| **Sep 2026** | 🥇 **Cutshort Security Hall of Fame** — multiple Critical/High disclosures |
+| **Sep 2026** | 🥇 **Cutshort Security Hall of Fame** - multiple Critical/High disclosures |
 | **Nov 2026** | 🏆 **INDMoney Security Hall of Fame** |
-| **2026 →** | 🎯 **YesWeHack** — KYC-verified hunter, 12 reports, Rank #3,790 |
-| **Nov 2022 → present** | 🐉 **Top 1% on TryHackMe** — Rank #5,955 · 318 rooms · 32 badges |
-| **Feb – Oct 2024** | 🏅 **Top 25** — VishwaCTF'24 · DEFCON Delhi CTF'24 · Apoorv CTF'24 · EKOCTF'24 |
-| **Feb 2024** | 🥈 **2nd Runner-up** — BFCET Hack |
-| **Nov 2022** | 🥉 **3rd Prize** — *KarvIt*, digital forensics tool that recovers permanently deleted files from memory |
-| **Dec 2022 – May 2025** | 👑 **President, Association of Computer Enthusiasts** — led 500+ members; organized **ACECTF 1.0** (2,000+ players) & HackVSIT 6.0 |
+| **2026 →** | 🎯 **YesWeHack** - KYC-verified hunter, 12 reports, Rank #3,790 |
+| **Nov 2022 → present** | 🐉 **Top 1% on TryHackMe** - Rank #2,104 · 581 rooms · 47 badges |
+| **Feb – Oct 2024** | 🏅 **Top 25** - VishwaCTF'24 · DEFCON Delhi CTF'24 · Apoorv CTF'24 · EKOCTF'24 |
+| **Feb 2024** | 🥈 **2nd Runner-up** - BFCET Hack |
+| **Nov 2022** | 🥉 **3rd Prize** - *KarvIt*, digital forensics tool that recovers permanently deleted files from memory |
+| **Dec 2022 – May 2025** | 👑 **President, Association of Computer Enthusiasts** - led 500+ members; organized **ACECTF 1.0** (2,000+ players) & HackVSIT 6.0 |
 
 <p align="center">
   <img src="https://img.shields.io/badge/75_CTF_WRITEUPS-00FF41?style=flat-square&labelColor=000000" />
@@ -90,12 +90,13 @@ root@sh1v4ng:~$ tail -n 4 ~/career.log
 <summary><b>📜 Certifications & Education</b></summary>
 
 **Certifications**
-- AWS Certified Cloud Practitioner (CLF-C02) — May 2026
-- Google Cybersecurity Professional Certificate, Coursera — Nov 2024
+- TryHackMe Junior Pentest 1 (Ongoing) - January 2027 (Expected)
+- AWS Certified Cloud Practitioner (CLF-C02) - May 2026
+- Google Cybersecurity Professional Certificate, Coursera - Nov 2024
 
 **Education**
-- MCA, Cybersecurity — Amity University Online (2025 – 2027), GPA 8.2
-- BCA — Guru Gobind Singh Indraprastha University (2022 – 2025), GPA 8.9
+- MCA, Cybersecurity - Amity University Online (2025 – 2027), GPA 8.2
+- BCA - Guru Gobind Singh Indraprastha University (2022 – 2025), GPA 8.9
 
 </details>
 
